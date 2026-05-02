@@ -1,0 +1,11 @@
+langchain
+langchain-pinecone
+langchain-core
+langchain-community
+openai
+pymongo
+lxml
+pymupdf
+spacy
+tqdm
+python-dotenv

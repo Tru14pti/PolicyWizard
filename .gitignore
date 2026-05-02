@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+documents/
+*.xml
+# Keep example files
+!.env.example
